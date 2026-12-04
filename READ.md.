@@ -1,0 +1,15 @@
+# detection-lab
+Purpose: document a self-built detection lab, end to end.
+
+## Architecture
+(3 VMs: Windows Server DC, Windows 10 client, Ubuntu + Wazuh)
+
+## Tools
+Sysmon, Wazuh, VirtualBox
+
+## Detections
+| # | Detection | ATT&CK | Query | False positives |
+|---|-----------|--------|-------|-----------------|
+
+## Lessons learned
+(added weekly)
